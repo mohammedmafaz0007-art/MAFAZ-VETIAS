@@ -1,2 +1,2 @@
 # MAFAZ-VETIAS
-Learning mern
+Learning mern with ai
